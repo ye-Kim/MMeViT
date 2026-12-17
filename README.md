@@ -22,15 +22,15 @@ We propose a multimodal(3-axis accelerometer and gyrometer from IMU sensors, ske
 ```
 
 ### Preprocessing
-![preprocessing](./figures/preprocessing.png)
+![preprocessing](./figures/figure_preprocess.png)
 
 
 ### Model 
-![model](./figures/model.png) 
+![model](./figures/figure_model.png) 
 
 ## Citations
 If you found this repo useful, please consider citing our paper: 
-<!-- 나중에수정하기-->
+
 ```
 @article{kim2025MMeViT,
     title = {MMeViT: Multi-Modal ensemble ViT for Post-Stroke Rehabilitation Action Recognition},
