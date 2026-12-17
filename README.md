@@ -1,5 +1,5 @@
 # MMeViT
-This is an official implemetnation of arXiv paper: "[MMeViT: Multi-Modal ensemble ViT for Post-Stroke Rehabilitation Action Recognition](https://arxiv.org/abs/2509.23044)"
+This is an official implemetnation of paper, "Multimodal ensemble deep learning for recognition of upper-limb activities of daily living in stroke patients using wearable inertial sensor and skeleton data" (arXiv: https://arxiv.org/abs/2509.23044)
 
 ## Overview
 We propose a multimodal(3-axis accelerometer and gyrometer from IMU sensors, skeleton from RGBD camera) deep learning model specialized for the Human Action Recognition of post-stroke patients. The sensor data are converted into 3-channel 2D images, and the skeleton data is converted Gaussian map to be respectively used as an input of a ViT-based model that classifies the label(action).
